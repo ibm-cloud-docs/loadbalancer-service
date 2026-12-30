@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Known issues and limitations with IBM Cloud Load Balancer
+# Known issues and limitations with IBM Cloud Load Balancer service
 {: #known-issues-and-limitations-with-ibm-cloud-load-balancer}
 
-Provides information on the currently known issues and limitations with the {{site.data.keyword.loadbalancer_full}} service.
+Learn about the currently known issues and limitations with {{site.data.keyword.loadbalancer_full}}, including data center and pricing information.
 {: shortdesc}
 
 ## Known issues

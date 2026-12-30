@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: data logs
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Logging for IBM Cloud Load Balancer
+# Configuring logging for IBM Cloud Load Balancer
 {: #ibm-cloud-logging}
 
-Data and health check logs are valuable for debugging and maintenance purposes. With the data logging feature enabled, IBM Cloud Load Balancer forwards these logs to the [IBM Cloud Logs](https://cloud.ibm.com/observe/logging){: external} under your account.
+Enable data and health check logs, which are valuable for debugging and maintenance purposes. With the data logging feature enabled, {{site.data.keyword.loadbalancer_full}} forwards these logs to the [IBM Cloud Logs](https://cloud.ibm.com/observe/logging){: external} under your account.
 {: shortdesc}
 
 You can enable or disable this feature by:

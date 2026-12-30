@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: l7, layer 7, monitor, manage, service
 
@@ -12,10 +12,11 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Monitoring and managing your service
+# Managing and monitoring your IBM Cloud Load Balancer service
 {: #monitoring-and-managing-your-service}
 
-You can edit your configuration or monitor your service performance by clicking the load balancer name in the load balancer summary page.
+Learn how to manage and monitor your {{site.data.keyword.loadbalancer_full}} service, including editing your configuration and viewing performance, by clicking the load balancer name in the load balancer summary page.
+{: shortdesc}
 
 The **fully qualified domain name (FQDN) address** of your load balancer instance can be seen by clicking **Details**. Your users are able to connect to your application by using this FQDN address.
 

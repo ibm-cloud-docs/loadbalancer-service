@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: slapi
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# IBM Cloud Load Balancer API reference
+# IBM Cloud Load Balancer API reference guide
 {: #api-reference}
 
-The SoftLayer application programming interface (API) is the development interface that gives developers and system administrators direct interaction with the SoftLayer back-end system.
+Learn about the SoftLayer application programming interface (API) for {{site.data.keyword.loadbalancer_full}}, the development interface that gives developers and system administrators direct interaction with the SoftLayer back-end system.
 {: shortdesc}
 
 The SoftLayer API powers many of the features in the Customer Portal. Generally, if an interaction is possible in the Customer Portal, it can also be run in the API. Because you can programmatically interact with all portions of the SoftLayer environment within the API, you can use the API to automate tasks.

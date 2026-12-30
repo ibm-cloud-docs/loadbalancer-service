@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: resources, server, application, instance, configure
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring load-balancing options and placing your order
+# Configuring IBM Cloud Load Balancer options and finalizing your order
 {: #configure-load-balancing-parameters-and-place-order}
 
-Configure your load balancer and finalize your order.
+Learn how to configure protocols, health checks, and server instances for your {{site.data.keyword.loadbalancer_full}}, and then finalize your order.
 {: shortdesc}
 
 ## Step 1 - Adding protocols

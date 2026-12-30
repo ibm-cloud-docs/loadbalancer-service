@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: troubleshooting, problem, server, application
 
@@ -12,10 +12,13 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is my back-end server's health failing?
+# Why is my IBM Cloud Load Balancer back-end server health failing?
 {: #the-back-end-server-is-unhealthy}
 {: troubleshoot}
 {: support}
+
+Resolve back-end server health failures in {{site.data.keyword.loadbalancer_full}} by checking protocol and port configurations, health checks, and network settings.
+{: shortdesc}
 
 Your back-end server's health is failing.
 {: tsSymptoms}

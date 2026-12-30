@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-08-04"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: demo
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Demo: Network as a service
+# Building cloud-native apps with IBM Cloud network services
 {: #naas-video}
 
-{{site.data.keyword.cloud}} network services, including load balancers and security groups, make it easy to build cloud-native applications with greater security, performance, and resiliency. In this demo, learn how you can use these services to create a simple three-tiered web app in a matter of clicks.
+In this demo, learn how to use {{site.data.keyword.cloud}} network services, including load balancers and security groups, to create a simple three-tiered web app in a matter of clicks. These services make it easy to build cloud-native applications with greater security, performance, and resiliency.
 {: shortdesc}
 
 See how to [set up a web app with a load balancer and security groups](https://www.youtube.com/watch?v=LRvNCXvtkX0){: external}

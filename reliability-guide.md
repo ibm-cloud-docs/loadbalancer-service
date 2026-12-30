@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: create, use, elastic
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a load balancer service overview
+# Creating an IBM Cloud Load Balancer for scalability and availability
 {: #creating-and-using-an-ibm-cloud-load-balancer-for-elastic-server-load-balancing}
 
-The {{site.data.keyword.loadbalancer_full}} service helps improve the scalability and availability of your business-critical applications. It monitors the health of your application servers, uses smart load-balancing methods to distribute traffic among multiple servers, and dynamically adjusts its system capacity to handle varying traffic load.
+Improve the scalability and availability of your business-critical applications with {{site.data.keyword.loadbalancer_full}}. The service monitors the health of your application servers, uses smart load-balancing methods to distribute traffic among multiple servers, and dynamically adjusts its system capacity to handle varying traffic load.
 {: shortdesc}
 
 In this step-by-step guide, learn how to create and configure a new load balancer service.

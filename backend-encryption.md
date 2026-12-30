@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -12,13 +12,13 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting back-end encryption
+# Configuring back-end encryption for IBM Cloud Load Balancer
 {: #setting-backend-encryption}
 {: help}
 {: support}
 
-Back-end encryption is supported to allow end-to-end data traffic encryption. Not only is the traffic between the load balancer and the client encrypted, but so is the traffic between the load balancer and the backend server.
-{: #shortdesc}
+Enable end-to-end data traffic encryption with back-end encryption for {{site.data.keyword.loadbalancer_full}}. Not only is the traffic between the load balancer and the client encrypted, but so is the traffic between the load balancer and the back-end server.
+{: shortdesc}
 
 To enable back-end encryption:
 

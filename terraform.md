@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 subcollection: loadbalancer-service
 
@@ -10,10 +10,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up Terraform for IBM Cloud Load Balancer
+# Automating IBM Cloud Load Balancer provisioning with Terraform
 {: #terraform-setup}
 
-Terraform on {{site.data.keyword.cloud}} enables predictable and consistent provisioning of {{site.data.keyword.cloud_notm}} services so that you can rapidly build complex, multitier cloud environments that follow Infrastructure as Code (IaC) principles. Similar to using the {{site.data.keyword.cloud_notm}} CLI or API and SDKs, you can automate the provisioning, update, and deletion of your load balancer instances by using HashiCorp Configuration Language (HCL).
+Learn how to use Terraform on {{site.data.keyword.cloud}} to automate the provisioning, update, and deletion of your {{site.data.keyword.loadbalancer_full}} instances by using HashiCorp Configuration Language (HCL). Terraform enables predictable and consistent provisioning of {{site.data.keyword.cloud_notm}} services so that you can rapidly build complex, multitier cloud environments that follow Infrastructure as Code (IaC) principles, similar to using the {{site.data.keyword.cloud_notm}} CLI or API and SDKs.
 {: shortdesc}
 
 Looking for a managed Terraform on {{site.data.keyword.cloud}} solution? Try out [{{site.data.keyword.bplong}}](/docs/schematics?topic=schematics-getting-started). With {{site.data.keyword.bpshort}}, you can use the Terraform scripting language that you are familiar with. However, you do not need to install or manage the Terraform CLI or the {{site.data.keyword.cloud}} provider plug-in. {{site.data.keyword.bpshort}} also provides pre-defined Terraform templates that you can easily install from the {{site.data.keyword.cloud}} catalog.

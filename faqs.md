@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-12-30"
 
 keywords:
 
@@ -15,7 +15,7 @@ subcollection: loadbalancer-service
 # FAQ for IBM Cloud Load Balancer
 {: #faqs-for-ibm-cloud-load-balancer}
 
-The following frequently asked questions relate to the {{site.data.keyword.loadbalancer_full}} service.
+Find answers to frequently asked questions about {{site.data.keyword.loadbalancer_full}}, including supported protocols, health checks, firewall configurations, and pricing.
 {: shortdesc}
 
 ## How many load-balancing options are available in IBM Cloud?
