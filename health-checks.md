@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: health check, http, tcp, ports
 
@@ -12,12 +12,12 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Performing health checks
+# Configuring health checks for IBM Cloud Load Balancer
 {: #performing-health-checks-with-ibm-cloud-load-balancer}
 {: help}
 {: support}
 
-The load balancer conducts periodic health checks to monitor the health of the back-end ports and forwards client traffic to them. If a given back-end server port is found unhealthy, then new connections are not forwarded to it. The load balancer continues to monitor the health of these unhealthy ports, and resumes their use if they are found healthy again by successfully passing two consecutive health check attempts.
+Learn how {{site.data.keyword.loadbalancer_full}} conducts periodic health checks to monitor the health of the back-end ports and forwards client traffic to them. If a given back-end server port is found unhealthy, then new connections are not forwarded to it. The load balancer continues to monitor the health of these unhealthy ports, and resumes their use if they are found healthy again by successfully passing two consecutive health check attempts.
 {: shortdesc}
 
 Health check definitions are mandatory for each of the back-end application ports. The port and protocol under health check configuration must match with the defined back-end port and protocol. Otherwise, the configuration is rejected.

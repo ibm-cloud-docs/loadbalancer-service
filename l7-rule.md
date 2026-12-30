@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: layer 7 rules
 
@@ -12,10 +12,11 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Layer 7 rules
+# Configuring Layer 7 rules for IBM Cloud Load Balancer
 {: #layer-7-rules}
 
-Layer 7 rules define a portion of the incoming traffic that is to be matched with specific values.
+Learn about Layer 7 rules, which define the portion of incoming traffic that {{site.data.keyword.loadbalancer_full}} matches with specific values for traffic routing.
+{: shortdesc}
 
 * If the incoming traffic matches the specified value of a rule, then the rule evaluates to `true`.
 * Layer 7 rules are always associated with a Layer 7 policy. Multiple Layer 7 rules can be associated with the same Layer 7 policy.

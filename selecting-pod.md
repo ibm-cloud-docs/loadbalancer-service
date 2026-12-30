@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: pod, vlan, subnet, location, selection, point of delivery
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Selecting Point of Delivery (PoD) based locations by using the CLI and API
+# Specifying IBM Cloud Point of Delivery locations with the CLI and API
 {: #selecting-pod}
 
-Each physical data center location in {{site.data.keyword.cloud}} is divided into multiple, discrete networking LANs, otherwise known as PoDs. Each of these PoDs has its own separate network infrastructure, a limited number of VLANs, as well as public and private IP subnets. These VLANs and subnets are shared by all clients that have compute capacity that is provisioned within that PoD space.
+Learn how to specify Point of Delivery (PoD) based locations in {{site.data.keyword.cloud}} by using the CLI and API. Each physical data center location is divided into multiple, discrete networking LANs, otherwise known as PoDs. Each of these PoDs has its own separate network infrastructure, a limited number of VLANs, as well as public and private IP subnets. These VLANs and subnets are shared by all clients that have compute capacity that is provisioned within that PoD space.
 {: shortdesc}
 
 Currently, you can use the UI to select the deploying data center location at the specific zone, such as `tok02`. You can also select the deploying VLAN and subnet when you have the existing one. However, you cannot specify PoD-based locations except for a gateway appliance and VLAN in the console.
@@ -37,6 +37,12 @@ You can use the CLI and API to specify PoD by using the following option:
 {: codeblock}
 
 The `primaryBackendNetworkComponentId` can be obtained through the following API call:
+
+```sh
+slcli call-api SoftLayer_Network_Pod getAllObjects
+```
+{: codeblock}
+API call:
 
 ```sh
 slcli call-api SoftLayer_Network_Pod getAllObjects

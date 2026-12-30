@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: layer 7 policy
 
@@ -12,10 +12,11 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Layer 7 policy
+# Configuring Layer 7 policies for IBM Cloud Load Balancer
 {: #layer-7-policy}
 
-A Layer 7 (L7) policy is used to classify traffic by matching its L7 information with L7 rules, and then taking specific actions if those rules match.
+Learn how to classify traffic with Layer 7 (L7) policies in {{site.data.keyword.loadbalancer_full}}, which match L7 information with L7 rules and then take specific actions if those rules match.
+{: shortdesc}
 
 * A policy is applied to a front-end application port (protocol).
 * Multiple policies can be applied to the same protocol.

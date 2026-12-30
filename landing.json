@@ -35,17 +35,17 @@
     "view_more": "/docs/overview?topic=overview-whatsnew",
     "tiles": [
       {
-          "date": "April 2020",
-          "title": "Public subnet selection for public-to-private load balancers"
-        },
-        {
-          "date": "March 2020",
-          "title": "Support redirection from HTTP to HTTPS"
-        },
-        {
-          "date": "September 2019",
-          "title": "Support for X-Forwarded-Proto Header"
-        }
+        "date": "April 2020",
+        "title": "Public subnet selection for public-to-private load balancers"
+      },
+      {
+        "date": "March 2020",
+        "title": "Support redirection from HTTP to HTTPS"
+      },
+      {
+        "date": "September 2019",
+        "title": "Support for X-Forwarded-Proto Header"
+      }
     ]
   }
 }

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: error, message, troubleshooting, problems
 
@@ -12,12 +12,12 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Error message troubleshooting
+# Troubleshooting IBM Cloud Load Balancer error messages
 {: #error-message-troubleshooting}
 {: troubleshoot}
 {: support}
 
-The following table provides information on common error messages that you might encounter when you create or update an instance of {{site.data.keyword.loadbalancer_full}}.
+Resolve common error messages that you might encounter when you create or update an instance of {{site.data.keyword.loadbalancer_full}}. The following table describes each error and its solution.
 {: shortdesc}
 
 |Error|Explanation|Solution|

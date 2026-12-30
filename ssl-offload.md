@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: ssl offload, cipher
 
@@ -12,10 +12,11 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# SSL offload with IBM Cloud Load Balancer
+# Configuring SSL offload with IBM Cloud Load Balancer
 {: #ssl-offload-with-ibm-cloud-load-balancer}
 
-For all incoming HTTPS connections, the load balancer service ends the SSL connection and establishes a plain text HTTP communication with the back-end server. CPU-intensive SSL handshakes and encryption or decryption tasks are shifted away from the back-end servers, allowing them to use all their CPU cycles for processing application traffic.
+Learn how {{site.data.keyword.loadbalancer_full}} improves back-end server performance by offloading SSL tasks. For all incoming HTTPS connections, the load balancer service ends the SSL connection and establishes a plain text HTTP communication with the back-end server. CPU-intensive SSL handshakes and encryption or decryption tasks are shifted away from the back-end servers, allowing them to use all their CPU cycles for processing application traffic.
+{: shortdesc}
 
 An SSL certificate is required for the load balancer to handle SSL offloading tasks. You can use a pre-existing SSL certificate or purchase a new one, and manage it through the [SSL Certificates page](https://cloud.ibm.com/classic/security/sslcerts){: external}.
 

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: about, fqdn, http, https, tcp, features, logs, layer 7, monitoring, health checks
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About IBM Cloud Load Balancer
+# IBM Cloud Load Balancer: Features and benefits
 {: #about-ibm-cloud-load-balancer}
 
-The {{site.data.keyword.loadbalancer_full}} service offers the following features:
+Learn about the features of {{site.data.keyword.loadbalancer_full}}, including public and internal load balancing, basic load balancing, server health checks, SSL offload, and Layer 7 support.
 {: shortdesc}
 
 * Public (internet-facing) load balancer

@@ -14,12 +14,18 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - getting-started.md
-      - about.md
-      - basic-load-balancing.md
-      - explore-load-balancers.md
-      - naas-overview.md
-      - external-resources.md
+      - topic: getting-started.md
+        navtitle: Getting started
+      - topic: about.md
+        navtitle: About IBM Cloud Load Balancer
+      - topic: basic-load-balancing.md
+        navtitle: Load balancer basics
+      - topic: explore-load-balancers.md
+        navtitle: Exploring IBM Cloud load balancers
+      - topic: naas-overview.md
+        navtitle: 'Demo: Network as a service'
+      - topic: external-resources.md
+        navtitle: Other resources
       - link:
           label: What is load balancing?
           href: https://www.ibm.com/think/topics/load-balancing
@@ -29,45 +35,67 @@ toc:
       - topicgroup:
           label: Using an elastic load balancer for server load balancing
           topics:
-          - reliability-guide.md
-          - begin-lb-config.md
-          - identify-app-resources.md
-          - managing-lb.md
-      - terraform.md
+          - topic: reliability-guide.md
+            navtitle: Creating a load balancer service overview
+          - topic: begin-lb-config.md
+            navtitle: Selecting the service and configuring basic options
+          - topic: identify-app-resources.md
+            navtitle: Configuring options and placing your order
+          - topic: managing-lb.md
+            navtitle: Monitoring and managing your service
+      - topic: terraform.md
+        navtitle: Setting up Terraform
       - topicgroup:
           label: Performing load balancer advanced tasks
           topics:
-          - custom-ciphers.md
-          - health-checks.md
-          - ssl-offload.md
-          - advanced-traffic.md
-          - monitoring-metrics.md
-          - backend-encryption.md
-          - logging.md
-          - selecting-pod.md
+          - topic: custom-ciphers.md
+            navtitle: Choosing a preferred cipher suite
+          - topic: health-checks.md
+            navtitle: Performing health checks
+          - topic: ssl-offload.md
+            navtitle: SSL offload
+          - topic: advanced-traffic.md
+            navtitle: Advanced traffic management
+          - topic: monitoring-metrics.md
+            navtitle: Monitoring metrics
+          - topic: backend-encryption.md
+            navtitle: Setting back-end encryption
+          - topic: logging.md
+            navtitle: Logging
+          - topic: selecting-pod.md
+            navtitle: Selecting PoD-based locations
       - topicgroup:
           label: Layer 7 support
           topics:
-          - l7-explained.md
-          - l7-policy.md
-          - l7-rule.md
-          - l7-pool.md
+          - topic: l7-explained.md
+            navtitle: Layer 7 load balancing
+          - topic: l7-policy.md
+            navtitle: Layer 7 policy
+          - topic: l7-rule.md
+            navtitle: Layer 7 rules
+          - topic: l7-pool.md
+            navtitle: Layer 7 pool
   - navgroup:
       id: reference
       topics:
-      - apis.md
+      - topic: apis.md
+        navtitle: API reference
       - link:
           label: Terraform reference
           href: https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/lb_service
   - navgroup:
       id: help
       topics:
-      - known-limitations.md
+      - topic: known-limitations.md
+        navtitle: Known issues and limitations
       - faqs.md
       - topicgroup:
           label: Troubleshooting
           topics:
-          - troubleshooting-application.md
+          - topic: troubleshooting-application.md
+            navtitle: Why is my back-end server's health failing?
           - troubleshooting-provisioning.md
-          - troubleshooting-errors.md
-      - getting-help.md
+          - topic: troubleshooting-errors.md
+            navtitle: Error message troubleshooting
+      - topic: getting-help.md
+        navtitle: Getting help and support

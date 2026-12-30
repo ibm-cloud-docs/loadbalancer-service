@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: options, load balancing, configure, protocol, health check
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Selecting the service and configuring basic options
+# Selecting and configuring IBM Cloud Load Balancer basic options
 {: #configuring-ibm-cloud-load-balancer-basic-parameters}
 
-To begin creating your new {{site.data.keyword.loadbalancer_full}}, select **{{site.data.keyword.loadbalancer_full}}** from the Load Balancer page of the [IBM Cloud catalog](https://cloud.ibm.com/catalog/infrastructure/load-balancer-group), then click **Create**.
+Learn how to begin creating your new {{site.data.keyword.loadbalancer_full}} by selecting the service from the Load Balancer page of the [IBM Cloud catalog](https://cloud.ibm.com/catalog/infrastructure/load-balancer-group), clicking **Create**, and configuring basic options such as the name, data center, and type.
 {: shortdesc}
 
 When the configuration page appears, follow these steps:

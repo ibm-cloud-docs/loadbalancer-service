@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-30"
 
 keywords: help, support, troubleshooting
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support
+# Getting help and support for IBM Cloud Load Balancer
 {: #getting-help-and-support-for-ibm-cloud-load-balancer}
 
-If you experience an issue or have questions when using IBM Cloud® Load Balancer service, you can use the following resources before you open a support case.
+If you experience an issue or have questions when using {{site.data.keyword.loadbalancer_full}}, you can use the following resources, such as the FAQs, troubleshooting documentation, and status page, before you open a support case.
 {: shortdesc}
 
 * Review the [FAQs](/docs/loadbalancer-service?topic=loadbalancer-service-faqs-for-ibm-cloud-load-balancer) in the product documentation.

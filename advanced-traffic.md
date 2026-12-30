@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: traffic, management, connection, persistence
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Advanced traffic management with IBM Cloud Load Balancer
+# Configuring advanced traffic management in IBM Cloud Load Balancer
 {: #advanced-traffic-management-with-ibm-cloud-load-balancer}
 
-Learn about the various advanced traffic-management features available with the {{site.data.keyword.loadbalancer_full}} service.
+Learn about the various advanced traffic-management features available with {{site.data.keyword.loadbalancer_full}}, including maximum connections, session persistence, HTTP keep alive, and connection timeouts.
 {: shortdesc}
 
 ## Max connections

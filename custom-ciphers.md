@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2018
-lastupdated: "2018-11-13"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: cipher, suite, https
 
@@ -12,12 +12,12 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Choosing a preferred cipher suite for your HTTPS application
+# Configuring cipher suites for HTTPS in IBM Cloud Load Balancer
 {: #choosing-a-preferred-cipher-suite-for-your-https-application}
 {: help}
 {: support}
 
-Cipher algorithms help the {{site.data.keyword.loadbalancer_full}} form secure connections with its HTTP clients. IBM offers a suite of approved ciphers for you to choose from so that you can secure the communication between your load balancer and your clients.
+Choose a preferred cipher suite for your HTTPS application to secure communication between {{site.data.keyword.loadbalancer_full}} and your clients. Cipher algorithms help the load balancer form secure connections with its HTTP clients, and IBM offers a suite of approved ciphers for you to choose from.
 {: shortdesc}
 
 To choose a preferred cipher suite for an existing load balancer:

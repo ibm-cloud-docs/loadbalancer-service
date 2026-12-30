@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2019
-lastupdated: "2019-07-01"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: l7, layer 7
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Layer 7 load balancing
+# Distributing traffic with Layer 7 load balancing on IBM Cloud
 {: #layer-7-load-balancing}
 
-The {{site.data.keyword.loadbalancer_full}} service distributes traffic among multiple server instances, including bare-metal and virtual-server instances, by using Layer 7 (application layer) data.
+Learn how {{site.data.keyword.loadbalancer_full}} distributes traffic among multiple server instances, including bare-metal and virtual-server instances, by using Layer 7 (application layer) data.
 {: shortdesc}
 
 * The data traffic to be distributed is classified by using policies and rules.

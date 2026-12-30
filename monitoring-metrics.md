@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: monitor metrics
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Monitoring metrics by using IBM Cloud Monitoring
+# Monitoring IBM Cloud Load Balancer metrics with IBM Cloud Monitoring
 {: #monitoring-metrics}
 
-Support for the IBM Cloud Monitoring service ended 31 March 2020. {{site.data.keyword.loadbalancer_full}} monitoring is now provided with {{site.data.keyword.mon_full_notm}}, a third-party monitoring tool that specializes in data aggregation, usage alerts, and in-depth visualizations. For more information, see [{{site.data.keyword.mon_full_notm}}](https://www.ibm.com/products/cloud-monitoring).
+Learn how to monitor {{site.data.keyword.loadbalancer_full}} metrics with {{site.data.keyword.mon_full_notm}}, a third-party monitoring tool that specializes in data aggregation, usage alerts, and in-depth visualizations. Support for the IBM Cloud Monitoring service ended 31 March 2020. For more information, see [{{site.data.keyword.mon_full_notm}}](https://www.ibm.com/products/cloud-monitoring).
 {: shortdesc}
 
 Load balancers calculate the metrics and send those metrics to your {{site.data.keyword.mon_full_notm}} instance, which reflects different types of use and traffic. You can visualize and analyze metrics from either the {{site.data.keyword.mon_full_notm}} dashboard, or its API.

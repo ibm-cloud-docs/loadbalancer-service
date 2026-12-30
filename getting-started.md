@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-30"
 
 keywords: load balancer, order
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting started with IBM Cloud Load Balancer 
+# Getting started with the IBM Cloud Load Balancer service
 {: #getting-started}
 
-The {{site.data.keyword.loadbalancer_full}} service helps customers improve availability of their business-critical applications by distributing traffic among multiple application server instances, and by forwarding traffic to healthy instances only. 
+Improve the availability of your business-critical applications with {{site.data.keyword.loadbalancer_full}} by distributing traffic among multiple application server instances, and by forwarding traffic to healthy instances only.
 {: shortdesc}
 
 To use {{site.data.keyword.loadbalancer_full}}, you require two main items: 

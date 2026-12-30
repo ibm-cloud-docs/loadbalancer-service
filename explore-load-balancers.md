@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: compare, explore
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Exploring IBM Cloud load balancers
+# Comparing IBM Cloud load balancing solutions
 {: #explore}
 
-IBM Cloud offers several load balancing solutions to choose from. The following table compares the load balancing solutions to help you choose the one that's right for you. To learn more about the individual offering, click its name in the table.
+Compare the load balancing solutions that IBM Cloud offers, including {{site.data.keyword.loadbalancer_full}} and Citrix NetScaler VPX (Standard and Platinum), to choose the one that's right for you. To learn more about an individual offering, click its name in the table.
 {: shortdesc}
 
 

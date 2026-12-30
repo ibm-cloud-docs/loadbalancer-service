@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-28"
+lastupdated: "2026-12-30"
 
 keywords: basics, load balancing
 
@@ -12,10 +12,10 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Load balancer basics
+# IBM Cloud Load Balancer: Distributing traffic across servers
 {: #ibm-cloud-load-balancer-basics}
 
-The {{site.data.keyword.loadbalancer_full}} service distributes traffic among multiple server instances (bare metal and virtual server) that reside locally, within the same data center.
+Learn how {{site.data.keyword.loadbalancer_full}} distributes traffic among multiple server instances (bare metal and virtual server) that reside locally, within the same data center.
 {: shortdesc}
 
 ## Public-to-private load balancer

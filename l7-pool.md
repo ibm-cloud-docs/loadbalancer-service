@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2019
-lastupdated: "2019-07-01"
+  years: 2017, 2026
+lastupdated: "2026-12-30"
 
 keywords: layer 7 pool
 
@@ -12,10 +12,11 @@ subcollection: loadbalancer-service
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Layer 7 pool
+# Configuring Layer 7 pools for IBM Cloud Load Balancer
 {: #layer-7-pool}
 
-A Layer 7 (L7) pool is a logical grouping of the servers (members) for handling incoming requests.
+Learn about Layer 7 (L7) pools in {{site.data.keyword.loadbalancer_full}}, a logical grouping of the servers (members) for handling incoming requests, and how to configure session persistence and health checks.
+{: shortdesc}
 
 The Layer 7 load balancing feature can direct the incoming traffic to different back-end pools based
 on the policies and rules. This feature is supported by associating multiple L7 pools with a load balancer. Layer 7 pools are used with the Layer 7 policies whose action is `redirect to pool`.
